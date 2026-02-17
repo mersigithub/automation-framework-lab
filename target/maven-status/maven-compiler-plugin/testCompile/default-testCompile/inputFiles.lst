@@ -1,0 +1,9 @@
+/Users/mersi/Desktop/java_automation/automation-framework-lab/src/test/java/automation/base/BaseTest.java
+/Users/mersi/Desktop/java_automation/automation-framework-lab/src/test/java/automation/pages/LoginPage.java
+/Users/mersi/Desktop/java_automation/automation-framework-lab/src/test/java/automation/pages/SecurePage.java
+/Users/mersi/Desktop/java_automation/automation-framework-lab/src/test/java/automation/tests/LoginTest.java
+/Users/mersi/Desktop/java_automation/automation-framework-lab/src/test/java/automation/tests/LogoutTest.java
+/Users/mersi/Desktop/java_automation/automation-framework-lab/src/test/java/automation/utils/ConfigReader.java
+/Users/mersi/Desktop/java_automation/automation-framework-lab/src/test/java/automation/utils/DriverFactory.java
+/Users/mersi/Desktop/java_automation/automation-framework-lab/src/test/java/automation/utils/ScreenshotUtils.java
+/Users/mersi/Desktop/java_automation/automation-framework-lab/src/test/java/automation/utils/WaitUtils.java

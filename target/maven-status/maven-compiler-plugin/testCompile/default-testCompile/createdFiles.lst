@@ -1,0 +1,9 @@
+automation/base/BaseTest.class
+automation/tests/LoginTest.class
+automation/utils/DriverFactory.class
+automation/tests/LogoutTest.class
+automation/pages/SecurePage.class
+automation/utils/WaitUtils.class
+automation/utils/ConfigReader.class
+automation/pages/LoginPage.class
+automation/utils/ScreenshotUtils.class
